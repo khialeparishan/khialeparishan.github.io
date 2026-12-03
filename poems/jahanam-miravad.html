@@ -27,6 +27,7 @@ main{max-width:860px}
 <main>
 <article class="paper" aria-labelledby="poem-title">
 <h1 id="poem-title" class="poem-title">جهانم می‌رود</h1>
+<p class="poem-stats note" hidden>بازدید: <span id="poem-view-count"></span></p>
 
 <div class="poem">
 <p class="beit"><span class="hemistich">ای دوست بیا که توانم می‌رود</span> <span class="hemistich">باقی عمر در خزانم می‌رود</span></p>
@@ -80,5 +81,6 @@ fitPoem();
 document.fonts.ready.then(fitPoem);
 new ResizeObserver(fitPoem).observe(document.querySelector('.paper'));
 </script>
+<script defer src="../assets/analytics.js"></script>
 </body>
 </html>
